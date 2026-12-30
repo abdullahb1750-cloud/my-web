@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#E3DAC9">
+  <meta name="theme-color" content="#6B4423">
   <title>Academic Proposal Writing for AI Research</title>
   <meta name="description" content="Student presentation on writing strong, testable academic proposals for AI research.">
   <style>
@@ -13,8 +13,8 @@
       --paper: #f7f8fb;
       --white: #ffffff;
       --line: #dde3ec;
-      --blue: #315df5;
-      --blue-dark: #2448c6;
+      --blue: #6B4423;
+      --blue-dark: #4E3018;
       --cyan: #66d9e8;
       --yellow: #ffd166;
     }
@@ -38,24 +38,28 @@
       min-height: 100vh;
       overflow: hidden;
       background:
-        radial-gradient(circle at 79% 18%, rgba(102, 217, 232, 0.15), transparent 22rem),
-        linear-gradient(135deg, #fbfcff 0%, #f4f7fb 100%);
+        radial-gradient(circle at 79% 18%, rgba(227, 218, 201, 0.45), transparent 22rem),
+        linear-gradient(135deg, #fbfaf7 0%, #f4f1ea 100%);
     }
 
+    /* Full-width brown header, visible on desktop and phone */
     .nav {
-      width: min(1180px, calc(100% - 48px));
-      height: 88px;
-      margin: 0 auto;
+      width: 100%;
+      height: 80px;
+      margin: 0;
+      padding: 0 max(24px, calc((100% - 1180px) / 2 + 24px));
       display: flex;
       align-items: center;
       justify-content: space-between;
+      background: #6B4423;
+      box-shadow: 0 4px 18px rgba(78, 48, 24, 0.25);
     }
 
     .brand {
       display: inline-flex;
       align-items: center;
       gap: 11px;
-      color: var(--ink);
+      color: #ffffff;
       text-decoration: none;
       font-weight: 800;
       letter-spacing: -0.02em;
@@ -67,15 +71,14 @@
       display: grid;
       place-items: center;
       border-radius: 11px;
-      color: white;
-      background: var(--ink);
-      box-shadow: 0 8px 22px rgba(8, 17, 31, 0.14);
+      color: #6B4423;
+      background: #E3DAC9;
     }
 
     .brand-mark svg { width: 21px; height: 21px; }
 
     .nav-link {
-      color: var(--ink);
+      color: #ffffff;
       text-decoration: none;
       font-size: 14px;
       font-weight: 750;
@@ -84,11 +87,11 @@
       transition: background 160ms ease;
     }
 
-    .nav-link:hover { background: rgba(8, 17, 31, 0.06); }
+    .nav-link:hover { background: rgba(255, 255, 255, 0.14); }
 
     .hero {
       width: min(1180px, calc(100% - 48px));
-      min-height: calc(100vh - 88px);
+      min-height: calc(100vh - 80px);
       margin: 0 auto;
       display: grid;
       grid-template-columns: minmax(0, 1.08fr) minmax(360px, 0.92fr);
@@ -167,13 +170,13 @@
     .primary-button {
       color: white;
       background: var(--blue);
-      box-shadow: 0 14px 34px rgba(49, 93, 245, 0.24);
+      box-shadow: 0 14px 34px rgba(107, 68, 35, 0.28);
     }
 
     .primary-button:hover {
       transform: translateY(-2px);
       background: var(--blue-dark);
-      box-shadow: 0 18px 38px rgba(49, 93, 245, 0.28);
+      box-shadow: 0 18px 38px rgba(107, 68, 35, 0.32);
     }
 
     .secondary-button {
@@ -219,8 +222,8 @@
     }
 
     .avatar:nth-child(2) { background: var(--blue); }
-    .avatar:nth-child(3) { background: #22a9b7; }
-    .avatar:nth-child(4) { background: #e5a83f; }
+    .avatar:nth-child(3) { background: #8B5E3C; }
+    .avatar:nth-child(4) { background: #C9AE8F; color: var(--ink); }
 
     .visual {
       position: relative;
@@ -233,14 +236,14 @@
       position: absolute;
       width: 470px;
       height: 470px;
-      border: 1px solid rgba(49, 93, 245, 0.12);
+      border: 1px solid rgba(107, 68, 35, 0.14);
       border-radius: 50%;
     }
 
     .orbit::before, .orbit::after {
       content: "";
       position: absolute;
-      border: 1px solid rgba(49, 93, 245, 0.09);
+      border: 1px solid rgba(107, 68, 35, 0.1);
       border-radius: 50%;
       inset: 42px;
     }
@@ -269,7 +272,7 @@
       width: 230px;
       height: 230px;
       border-radius: 50%;
-      background: #eef2ff;
+      background: #F3EEE6;
     }
 
     .slide-kicker {
@@ -348,11 +351,11 @@
       display: block;
       flex: 1;
       border-radius: 4px 4px 1px 1px;
-      background: #dfe6ff;
+      background: #EDE4D6;
     }
 
     .mini-bars i:nth-child(1) { height: 35%; }
-    .mini-bars i:nth-child(2) { height: 72%; background: #aabafa; }
+    .mini-bars i:nth-child(2) { height: 72%; background: #C9AE8F; }
     .mini-bars i:nth-child(3) { height: 52%; }
     .mini-bars i:nth-child(4) { height: 92%; background: var(--blue); }
 
@@ -457,11 +460,10 @@
     }
 
     @media (max-width: 620px) {
-      .nav, .hero { width: min(100% - 32px, 1180px); }
-      .nav { height: 76px; }
+      .nav { height: 68px; padding: 0 16px; }
       .nav-link { display: none; }
       .brand { font-size: 14px; }
-      .hero { min-height: calc(100vh - 76px); padding: 30px 0 48px; gap: 30px; }
+      .hero { width: min(100% - 32px, 1180px); min-height: calc(100vh - 68px); padding: 30px 0 48px; gap: 30px; }
       h1 { font-size: clamp(48px, 16vw, 66px); }
       .lede { margin-top: 22px; font-size: 16px; }
       .actions { flex-direction: column; align-items: stretch; }
@@ -482,67 +484,6 @@
       html { scroll-behavior: auto; }
       * { transition: none !important; }
     }
-    /* ---- Brown theme overrides ---- */
-:root {
-  --blue: #6B4423;
-  --blue-dark: #4E3018;
-}
-
-/* Full-width brown header, visible on desktop and phone */
-.nav {
-  width: 100%;
-  max-width: none;
-  height: 80px;
-  padding: 0 24px;
-  background: #6B4423;
-  box-shadow: 0 4px 18px rgba(78, 48, 24, 0.25);
-}
-
-.nav .brand,
-.nav .nav-link {
-  color: #ffffff;
-}
-
-.nav .brand-mark {
-  background: #E3DAC9;
-  color: #6B4423;
-  box-shadow: none;
-}
-
-.nav .nav-link:hover {
-  background: rgba(255, 255, 255, 0.14);
-}
-
-/* Replace remaining blue shades */
-.primary-button {
-  background: #6B4423;
-  box-shadow: 0 14px 34px rgba(107, 68, 35, 0.28);
-}
-
-.primary-button:hover {
-  background: #4E3018;
-  box-shadow: 0 18px 38px rgba(107, 68, 35, 0.32);
-}
-
-.orbit {
-  border-color: rgba(107, 68, 35, 0.15);
-}
-
-.mini-bars i:nth-child(1) { background: #EDE4D6; }
-.mini-bars i:nth-child(2) { background: #C9AE8F; }
-.mini-bars i:nth-child(4) { background: #6B4423; }
-
-.slide-card::after {
-  background: #F3EEE6;
-}
-
-/* Keep the header inside the page on phones */
-@media (max-width: 620px) {
-  .nav {
-    height: 68px;
-    padding: 0 16px;
-  }
-}
   </style>
 </head>
 <body>
